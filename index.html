@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥 Validador de Senha HARDCORE 🔥</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🔒 Validador de Senha HARDCORE 🔒</h1>
+    <p class="subtitle">Prepare-se para o desafio mais absurdo da sua vida! 😈</p>
+    
+    <div class="stats-container">
+      <div id="timer" class="stat">⏱️ 0:00</div>
+      <div id="score" class="stat">🏆 Pontuação: 0</div>
+      <div id="progress-text" class="stat">0/20 regras completadas</div>
+    </div>
+    
+    <progress id="progress-bar" value="0" max="20"></progress>
+    
+    <input type="text" id="senha" placeholder="Digite sua senha absurda..." autocomplete="off">
+    
+    <div id="feedback" class="feedback">🔒 Aguardando...</div>
+    
+    <div class="history-container">
+      <h3>📜 Histórico de Desafios</h3>
+      <ul id="history-list"></ul>
+    </div>
+    
+    <div class="button-container">
+      <button id="reset-btn" class="btn btn-primary">🔄 Recomeçar</button>
+      <button id="desistir-btn" class="btn btn-danger">😭 Desistir</button>
+    </div>
+    
+    <div class="tips">
+      <p>💡 <strong>Dicas:</strong></p>
+      <ul>
+        <li>Use Win + . (Windows) ou Cmd + Ctrl + Space (Mac) para abrir o teclado de emojis</li>
+        <li>Copie e cole emojis e símbolos de sites externos se necessário</li>
+        <li>Seja criativo! Quanto mais absurdo, melhor! 🤪</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
